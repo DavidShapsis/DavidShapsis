@@ -19,7 +19,7 @@ Student engineer, designing and building hardware across the full stack: CAD, cu
 
 See them all on my [projects page](https://davidshapsis.com/projects).
 
-## 🛠️ Toolbox
+## Toolbox
 
 - **CAD:** Autodesk Fusion, Onshape, SolidWorks (currently learning)
 - **Simulation:** Autodesk CFD (CFD), Ansys Workbench (FEA)
